@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Chocolate Day!</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Happy Chocolate Day Megha !</h1>
+            <p class="subtitle">A sweet surprise awaits you...</p>
+        </header>
+
+        <main>
+            <div class="gift-box-container" id="giftBoxContainer">
+                <div class="gift-box" id="giftBox">
+                    <div class="lid"></div>
+                    <div class="box"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <p class="instruction">Click to Open!</p>
+            </div>
+
+            <div class="content hidden" id="content">
+                <div class="greeting-card">
+                    <h2>You are sweeter than chocolate! 🍫</h2>
+                    <p id="typingText"></p>
+                </div>
+                <div class="chocolate-rain" id="chocolateRain"></div>
+                <button id="resetBtn" class="reset-btn">Send Another Gift</button>
+            </div>
+        </main>
+        <footer>
+            <p>Made with 🍫 and ❤️</p>
+        </footer>
+    </div>
+
+    <!-- Background Music (Optional) -->
+    <!-- <audio id="bgMusic" loop>
+        <source src="sweet_music.mp3" type="audio/mp3">
+    </audio> -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
